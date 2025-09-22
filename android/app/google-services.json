@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749440362272",
+    "project_id": "ayjar2-bf33a",
+    "storage_bucket": "ayjar2-bf33a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749440362272:android:368e99f2a3acc3d3d41945",
+        "android_client_info": {
+          "package_name": "com.example.ayjar2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArNGsmGudGcnsBsPqwykkIb6jznoaO718"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
